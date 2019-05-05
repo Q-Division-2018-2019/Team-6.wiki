@@ -39,7 +39,9 @@ We planned to use foam high-density foam sheet for the base of the chassis, to w
       pinMode(8,OUTPUT);
       pinMode(9,OUTPUT);
     }
-    if(data=='2'&&distance>25)
+    void loop()
+    {
+     if(data=='2'&&distance>25)
     {
       digitalWrite(2,LOW);
       digitalWrite(3,HIGH);
