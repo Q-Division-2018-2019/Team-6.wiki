@@ -145,3 +145,7 @@ if(Serial.available())
 ### WATER STORAGE 
 
 ![IMG_20190423_162513](https://user-images.githubusercontent.com/46920783/57199146-6368c200-6f99-11e9-852f-40f857dd0a3e.jpg)
+
+### BILL OF MATERIALS
+![SPRINT2BOM1](https://user-images.githubusercontent.com/46920783/57200016-b8a9d100-6fa3-11e9-80d1-81a8d11dbc4f.png)
+
