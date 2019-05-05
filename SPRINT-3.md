@@ -11,3 +11,118 @@ The commands are sent to microcontroller via bluetooth module .
 ![IMG_20190505_214324](https://user-images.githubusercontent.com/46920783/57197010-c8172300-6f7f-11e9-9eec-3d46f0a635f0.jpg)
 
 ### PROGRAM
+
+ #include <Servo.h>
+    #define trigPin 24
+    #define echoPin 25
+    Servo myservo; 
+    int sensorpin = A0;
+    int sensorvalue = 0;
+    int percentage = 0;
+    int pos = 0;
+    char data;
+    int i=0;
+
+    void setup()
+    {  
+      pinMode(2,OUTPUT);
+      pinMode(3,OUTPUT);
+      pinMode(4,OUTPUT);
+      pinMode(5,OUTPUT);
+      pinMode(6,OUTPUT);
+      pinMode(7,OUTPUT);
+      pinMode(8,OUTPUT);
+      pinMode(9,OUTPUT);
+      pinMode(11,OUTPUT);
+      pinMode(12,OUTPUT);
+      pinMode(trigPin, OUTPUT);
+      pinMode(echoPin, INPUT);
+      pinMode(22,OUTPUT);
+      myservo.attach(10);
+      Serial.begin(9600);
+     }
+     void loop()
+      {
+       float duration, distance;
+       digitalWrite(trigPin, LOW); 
+       delayMicroseconds(2);
+       digitalWrite(trigPin, HIGH);
+       delayMicroseconds(10);
+       digitalWrite(trigPin, LOW);
+       duration = pulseIn(echoPin, HIGH);
+       distance = (duration / 2) * 0.0344;
+       Serial.print("Distance = ");
+       Serial.print(distance);
+       Serial.println(" cm");
+       Serial.print("*d"+String(distance)+"*");
+       sensorvalue = analogRead(sensorpin);
+       Serial.print("analog Value = ");
+       Serial.print(sensorvalue);
+       percentage = map(sensorvalue, 1023,200,0,100);
+       Serial.print("\npercentage = ");
+       Serial.print(percentage);
+       Serial.print("%");
+       Serial.print("*m"+String(percentage)+"*");
+      
+if(Serial.available())
+  {
+   data=Serial.read();
+
+   if(data=='S')
+    {
+     for(i=0;i<2;i++)
+    {
+     digitalWrite(12,HIGH);
+     delay(1750);
+     digitalWrite(12,LOW);
+    } 
+
+      for (pos = 0; pos <= 90; pos += 1) { 
+      myservo.write(pos);              
+      delay(10);                       
+  }
+
+  for (pos = 90; pos >= 0; pos -= 1) { 
+    myservo.write(pos);              
+    delay(10);                      
+  }
+ 
+    digitalWrite(2,LOW);
+      digitalWrite(3,HIGH);
+      digitalWrite(4,HIGH);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,HIGH);
+      digitalWrite(8,HIGH);
+      digitalWrite(9,LOW);
+      delay(200);
+      digitalWrite(2,HIGH);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,HIGH);
+      digitalWrite(6,HIGH);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,HIGH);
+      delay(200);
+      digitalWrite(2,LOW);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,LOW);
+      
+      
+    }
+
+    else if(data=='W'&&percentage<10)
+     for(i=0;i<1;i++)
+        {
+         digitalWrite(12,HIGH);
+         delay(1750);
+      digitalWrite(12,LOW);
+      
+  
+    } 
