@@ -123,6 +123,92 @@ if(Serial.available())
          digitalWrite(12,HIGH);
          delay(1750);
       digitalWrite(12,LOW);
-      
+        } 
+
+  if(data=='2'&&distance>25)
+    {
+      digitalWrite(2,LOW);
+      digitalWrite(3,HIGH);
+      digitalWrite(4,HIGH);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,HIGH);
+      digitalWrite(8,HIGH);
+      digitalWrite(9,LOW);
+    }
+    
+     else if(data=='3')
+    {
+      digitalWrite(2,LOW);
+      digitalWrite(3,HIGH);
+      digitalWrite(4,LOW);
+      digitalWrite(5,HIGH);
+      digitalWrite(6,LOW);
+      digitalWrite(7,HIGH);
+      digitalWrite(8,LOW);
+      digitalWrite(9,HIGH);
+    }
+    else if(data=='4')
+    {
+      digitalWrite(2,HIGH);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,HIGH);
+      digitalWrite(6,HIGH);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,HIGH);
+    }
+    else if(data=='A')
+    {
+      for(i=0;i<=2;i++)
+    {
+      digitalWrite(2,LOW);
+      digitalWrite(3,HIGH);
+      digitalWrite(4,HIGH);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,HIGH);
+      digitalWrite(8,HIGH);
+      digitalWrite(9,LOW);
+      delay(1000);
+      digitalWrite(2,LOW);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,LOW);
+      digitalWrite(11,LOW);
+      delay(1000);
+      for(i=0;i<2;i++)
+       {
+        digitalWrite(12,HIGH);
+        delay(1750);
+        digitalWrite(12,LOW);
+       } 
+      for (pos = 0; pos <= 90; pos += 1) {
+    myservo.write(pos);              
+    delay(10);                       
+       }
+    for (pos = 90; pos >= 0; pos -= 1) { 
+    myservo.write(pos);              
+    delay(10);                       
+       }
+       }
+    }
   
-    } 
+    else
+    {
+      digitalWrite(2,LOW);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,LOW);
+      digitalWrite(11,LOW);
+    }
+  }
