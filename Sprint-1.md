@@ -70,6 +70,115 @@ void setup()
 
   Serial.begin(9600);
 
-
+ if(data=='1')
+    {
+      digitalWrite(2,HIGH);
+      digitalWrite(3,LOW);
+      digitalWrite(4,HIGH);
+      digitalWrite(5,LOW);
+      digitalWrite(6,HIGH);
+      digitalWrite(7,LOW);
+      digitalWrite(8,HIGH);
+      digitalWrite(9,LOW);
+    }
+    else if(data=='2'&&distance<=25)
+    {  for(i=0;i<=5;i++)
+    {
+        digitalWrite(22,HIGH);
+        delay(200);
+        digitalWrite(22,LOW);
+     
+      }
+    }
+    else if(data=='2'&&distance>25)
+    {
+      digitalWrite(2,LOW);
+      digitalWrite(3,HIGH);
+      digitalWrite(4,HIGH);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,HIGH);
+      digitalWrite(8,HIGH);
+      digitalWrite(9,LOW);
+    }
+    
+     else if(data=='3')
+    {
+      digitalWrite(2,LOW);
+      digitalWrite(3,HIGH);
+      digitalWrite(4,LOW);
+      digitalWrite(5,HIGH);
+      digitalWrite(6,LOW);
+      digitalWrite(7,HIGH);
+      digitalWrite(8,LOW);
+      digitalWrite(9,HIGH);
+    }
+    else if(data=='4')
+    {
+      digitalWrite(2,HIGH);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,HIGH);
+      digitalWrite(6,HIGH);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,HIGH);
+    }
+    else if(data=='A')
+    {
+      for(i=0;i<=2;i++)
+    {
+       digitalWrite(2,LOW);
+      digitalWrite(3,HIGH);
+      digitalWrite(4,HIGH);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,HIGH);
+      digitalWrite(8,HIGH);
+      digitalWrite(9,LOW);
+      delay(1000);
+       digitalWrite(2,LOW);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,LOW);
+      digitalWrite(11,LOW);
+      delay(1000);
+       for(i=0;i<2;i++)
+  {
+      digitalWrite(12,HIGH);
+      delay(1750);
+      digitalWrite(12,LOW);
+      
+  
+    } 
+      for (pos = 0; pos <= 90; pos += 1) { // goes from 0 degrees to 180 degrees
+    // in steps of 1 degree
+    myservo.write(pos);              // tell servo to go to position in variable 'pos'
+    delay(10);                       // waits 15ms for the servo to reach the position
+  }
+  for (pos = 90; pos >= 0; pos -= 1) { // goes from 180 degrees to 0 degrees
+    myservo.write(pos);              // tell servo to go to position in variable 'pos'
+    delay(10);                       // waits 15ms for the servo to reach the position
+  }
+         
+    }
+    }
+  
+    else
+    {
+      digitalWrite(2,LOW);
+      digitalWrite(3,LOW);
+      digitalWrite(4,LOW);
+      digitalWrite(5,LOW);
+      digitalWrite(6,LOW);
+      digitalWrite(7,LOW);
+      digitalWrite(8,LOW);
+      digitalWrite(9,LOW);
+      digitalWrite(11,LOW);
+    }
 
 
