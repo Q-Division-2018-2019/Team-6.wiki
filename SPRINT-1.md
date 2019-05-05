@@ -130,3 +130,6 @@ We planned to use foam high-density foam sheet for the base of the chassis, to w
   }
 
 ![IMG_20190404_195200](https://user-images.githubusercontent.com/46920783/57199291-e8a0a680-6f9a-11e9-8f54-bd1dce895889.jpg)
+
+### BILL OF MATERIALS
+![SPRINT1BOM1](https://user-images.githubusercontent.com/46920783/57199996-71bbdb80-6fa3-11e9-863f-10dacc83bb06.png)
