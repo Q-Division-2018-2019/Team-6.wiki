@@ -19,31 +19,55 @@ We planned to use foam high-density foam sheet for the base of the chassis, to w
 
 
 #include <Servo.h>
+
 #define trigPin 24
+
 #define echoPin 25
+
 Servo myservo; 
+
 int sensorpin = A0;
+
 int sensorvalue = 0;
+
 int percentage = 0;
+
 int pos = 0;
+
 char data;
 int i=0;
 
+
 void setup()
+
 { pinMode(2,OUTPUT);//23 front right
+
   pinMode(3,OUTPUT);
+
   pinMode(4,OUTPUT);//45 front left
+
   pinMode(5,OUTPUT);
+
   pinMode(6,OUTPUT);//67 back right
+
   pinMode(7,OUTPUT);
+
   pinMode(8,OUTPUT);//89 back left
+
   pinMode(9,OUTPUT);
+
   pinMode(11,OUTPUT);//pump
+
   pinMode(12,OUTPUT);//relay
+
   pinMode(trigPin, OUTPUT);
+
   pinMode(echoPin, INPUT);
+
   pinMode(22,OUTPUT);//buzzer
+
   myservo.attach(10);//servo
+
   Serial.begin(9600);
 
 
