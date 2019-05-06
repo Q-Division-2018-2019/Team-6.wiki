@@ -1,12 +1,12 @@
 # SEED SOWING, WATERING AND MOISTURE SENSING UNIT
-
+### FABRICATION PLAN
 Water storage needed a half litre container and in which the electronic pump was needed to be installed.
 
 For seed storage, we needed a small compartment which could store half kg of seeds with a funnel-shaped bottom.
 
 Soil Moisture sensor was also needed to be installed.
 
-### FABRICATION ASPECT
+### INTERACTION ASPECT
 •	Submergible electrical pump installed in the Plastic water container.
 
 •	Plastic container fixed to chassis base through the bent rod.
