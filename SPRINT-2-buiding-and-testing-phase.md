@@ -153,4 +153,4 @@ if(Serial.available())
 ### TESTING 
 
 IN this sprint 2 the bot was able to move the crank slider mechanism and the servo disk to dispense the seeds from the container and move through the channel to reach the soil.same time after the seed is placed,the pump inside the water container gets turned on and water the seed through the same channel.the values of moisture sensor is also collected at the same time. 
-
+the problem we faced was whenever it was digging it would lift the bot up and sometimes makes it unable to move thus we made it to just plce the seed on the soil.
