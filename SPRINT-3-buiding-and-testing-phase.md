@@ -217,3 +217,7 @@ if(Serial.available())
 
 ![IMG_20190504_123411](https://user-images.githubusercontent.com/46920783/57199499-2acae780-6f9d-11e9-8827-d3ebd3c20aeb.jpg)
 
+### TESTING
+
+In this last sprint 3 all the working part was linked to mobile app via bluetooth thus was able to send moisture parcentage values and displayed on screen and it was able to receive the commands from the app for movement,seed sowing watering. 
+
