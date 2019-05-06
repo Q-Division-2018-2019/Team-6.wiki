@@ -133,3 +133,7 @@ We planned to use foam high-density foam sheet for the base of the chassis, to w
 
 ### BILL OF MATERIALS
 ![SPRINT1BOM1](https://user-images.githubusercontent.com/46920783/57199996-71bbdb80-6fa3-11e9-863f-10dacc83bb06.png)
+
+### TESTING
+In this sprint 1 the bot could able to move forward,backward,right,left.depending on the command sent from bluetooth. 
+
