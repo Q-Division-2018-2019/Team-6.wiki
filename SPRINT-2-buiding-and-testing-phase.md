@@ -150,3 +150,7 @@ if(Serial.available())
 ### BILL OF MATERIALS
 ![SPRINT2BOM1](https://user-images.githubusercontent.com/46920783/57200016-b8a9d100-6fa3-11e9-80d1-81a8d11dbc4f.png)
 
+### TESTING 
+
+IN this sprint 2 the bot was able to move the crank slider mechanism and the servo disk to dispense the seeds from the container and move through the channel to reach the soil.same time after the seed is placed,the pump inside the water container gets turned on and water the seed through the same channel.the values of moisture sensor is also collected at the same time. 
+
