@@ -9,6 +9,9 @@ The commands are sent to microcontroller via bluetooth module .
 ### ANDROID APP
 
 ![IMG_20190505_214324](https://user-images.githubusercontent.com/46920783/57197010-c8172300-6f7f-11e9-9eec-3d46f0a635f0.jpg)
+### CIRCUIT CONNECTIONS
+![seedsowingcircuit](https://user-images.githubusercontent.com/46920783/57199872-e857d980-6fa1-11e9-8b47-c060cdd75594.png)
+
 
 ### PROGRAM
 
