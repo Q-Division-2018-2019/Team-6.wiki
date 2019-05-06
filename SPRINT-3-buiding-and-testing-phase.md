@@ -1,7 +1,10 @@
 # BLUETOOTH CONNECTION UNIT
 
+### FABRICATION PLAN
+Connection of individal components with bluetooth module and laying out the wire on the base of bot .
+
 ### INTERACTION ASPECTS
-The commands are sent to microcontroller via bluetooth module .
+The commands are sent to microcontroller via bluetooth module like 1,2,3,4 characters for movement.
 
 
 ![IMG_20190423_162507](https://user-images.githubusercontent.com/46920783/57199232-6617e700-6f9a-11e9-8d93-cb4fa57fb722.jpg)
